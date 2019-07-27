@@ -12,3 +12,5 @@ The `scripts` directory contains a special file called `start_docker_shell.sh` w
 
 ## Regular Deployment
 Although I truly recommend using docker to deploy JSShell, it is also possible to deploy it without it. Make sure you have a `mongoDB` database up and running. When done - update the `config.json` file with the corresponding data, such as the DB host, username and password. When deploying without docker, you also need to update the port in which the web server will run (usually 443, since I recommend using TLS), and the corresponding URL.
+
+Use the `manage.py` file to run the webserver AND the shell itself. That scripts accepts as a parameter which component you want to run (`web` / `shell`). Make sure the web server and the database are up and running before using the `shell` component.
