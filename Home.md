@@ -17,5 +17,3 @@ This component is responsible of holding all the precious information our system
 
 ### Shell
 This component is the main one we as end users will interact with. This part uses the great library `cmd2` to display a gorgeous command line interface (the `cmd2` developers even [stated](https://github.com/python-cmd2/cmd2#open-source-projects-using-cmd2) JSShell as one of the open source projects using their library)
-
-If you have any issues or questions that are not covered in this wiki, please reach out on twitter [@Daniel_Abeles](https://twitter.com/Daniel_Abeles).
